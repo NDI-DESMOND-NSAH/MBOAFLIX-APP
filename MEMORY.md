@@ -1,0 +1,3 @@
+- [Python venv setup](python-venv.md) — turtle app must use .venv312 with LD_LIBRARY_PATH prefix; system Python lacks _tkinter
+- [GIF conversion rule](gif-rule.md) — turtle bgpic/addshape only accept true GIF; all icons/backgrounds must be converted via Pillow
+- [Cameroon app architecture](app-arch.md) — single display_home() → display_signup/login → displaying_Home() → open_region_screen() → open_info_screen()
